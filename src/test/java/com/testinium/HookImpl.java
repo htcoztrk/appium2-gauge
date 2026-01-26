@@ -16,6 +16,7 @@ import io.appium.java_client.remote.IOSMobileCapabilityType;
 import io.appium.java_client.remote.MobileCapabilityType;
 import io.appium.java_client.remote.MobilePlatform;
 import org.apache.commons.lang3.StringUtils;
+import org.junit.jupiter.api.BeforeAll;
 import org.openqa.selenium.NoSuchElementException;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.remote.DesiredCapabilities;
@@ -46,7 +47,7 @@ public class HookImpl {
     protected URL hubUrl;
 
 
-    @BeforeScenario
+    @BeforeAll
     public void beforeScenario() throws Exception {
         System.out.println("!!!!!!!!!!!!!!!!!!!!!!!!!!!Test baslıyor!!!!!!!!!!!!!!!!!!!!!!!!!!!!!");
         System.out.println("!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!");
@@ -177,10 +178,11 @@ public class HookImpl {
 
     }
 
+    /*
     @AfterScenario
     public void afterScenario() {
         if(driver != null)
             driver.quit();
-    }
+    }*/
 
 }
